@@ -57,9 +57,6 @@ These are accuracy values saved in the original notebook. The Logistic Regressio
 ## Notes
 
 - This repository documents an academic project completed in 2023; it is not presented as a currently maintained prediction service.
-- The notebook's original introductory cell includes a student roll number. Consider removing that identifier from the notebook before keeping the public copy.
-- No license is provided for this project. Unless a license is added, the source code remains under the default copyright rules; public visibility does not automatically grant permission to reuse it.
-
 ---
 
 **Author:** Mitul Patel  
